@@ -1,0 +1,9 @@
+.DS_Store
+*.bak
+# original downloads (the game uses the converted .m4a files)
+vendor/music/src/
+# reference photos of real sets (other people's photos, kept local)
+references/
+# rooms that were tried and dropped
+vendor/models/backdrops/acropolis.glb
+vendor/models/backdrops/colosseum.glb

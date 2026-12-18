@@ -13,13 +13,34 @@ import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 import { mergeVertices } from './vendor/three-addons/utils/BufferGeometryUtils.js';
 import { PLAYLISTS } from './vendor/music/playlists.js?v=1';
 
+// ---------- download progress (drives the loading spinner in index.html) ----------
+export const LOADS = new Map(); // url -> { loaded, total, done }
+function loadGLTF(url) {
+  const rec = { loaded: 0, total: 0, done: false }; LOADS.set(url, rec);
+  const tell = () => window.dispatchEvent(new Event('load-progress'));
+  tell();
+  return new GLTFLoader().loadAsync(url, (e) => { rec.loaded = e.loaded; if (e.total) rec.total = e.total; tell(); })
+    .finally(() => { rec.done = true; tell(); });
+}
+async function fetchTracked(url) { // same progress tracking for raw files (the Greek STLs)
+  const rec = { loaded: 0, total: 0, done: false }; LOADS.set(url, rec);
+  const tell = () => window.dispatchEvent(new Event('load-progress'));
+  try {
+    const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status);
+    rec.total = +r.headers.get('content-length') || 0;
+    const rd = r.body.getReader(), parts = [];
+    for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); rec.loaded += value.length; tell(); }
+    return await new Blob(parts).arrayBuffer();
+  } finally { rec.done = true; tell(); }
+}
+
 // ---------- photo-real model: Poly Haven "Chess Set" (CC0, Riley Queen), 2k textures ----------
 // One square in the model is 0.058 m; our squares are 1 unit.
 const MODEL_SQ = 0.058;
 export const MODEL = { ready: false, pieces: {}, board: null, mats: {} };
 async function loadStaunton() {
   try {
-    const gltf = await new GLTFLoader().loadAsync('./vendor/models/chess_set/chess_set_2k.gltf');
+    const gltf = await loadGLTF('./vendor/models/chess_set/chess_set_2k.gltf');
     gltf.scene.traverse((o) => {
       const m = o.name.match(/^piece_([a-z]+)_(white|black)/); // a node may hold several meshes (bishop)
       if (o.name === 'board') MODEL.board = o;
@@ -51,7 +72,7 @@ export const LEWIS = { ready: false, pieces: {}, board: null };
 const LEWIS_TYPE = { King: 'k', Queen: 'q', Bishop: 'b', Knight: 'n', Castle: 'r', Pawn: 'p' };
 async function loadLewis() {
   try {
-    const gltf = await new GLTFLoader().loadAsync('./vendor/models/lewis/lewis.glb');
+    const gltf = await loadGLTF('./vendor/models/lewis/lewis.glb');
     gltf.scene.traverse((o) => {
       const m = o.name.match(/^(King|Queen|Bishop|Knight|Castle|Pawn)[ _](WHITE|BLACK)/); // loader turns spaces into _ and drops dots
       if (o.name === 'Board') LEWIS.board = o;
@@ -98,9 +119,7 @@ function parseSTL(buf) {
 async function loadGreek() {
   try {
     await Promise.all('kqbnrp'.split('').map(async (t) => {
-      const r = await fetch(`./vendor/models/greek/${t}.stl`);
-      if (!r.ok) throw new Error(t + ' ' + r.status);
-      GREEK.geo[t] = parseSTL(await r.arrayBuffer());
+      GREEK.geo[t] = parseSTL(await fetchTracked(`./vendor/models/greek/${t}.stl`));
     }));
     GREEK.ready = true;
   } catch (e) { console.warn('Greek model failed to load', e); }
@@ -121,7 +140,7 @@ export async function loadBackdrop(items) {
   const root = new THREE.Group();
   await Promise.all(items.map(async (it) => {
     try {
-      const gltf = await new GLTFLoader().loadAsync(it.file);
+      const gltf = await loadGLTF(it.file);
       const m = gltf.scene;
       const inner = new THREE.Group(); inner.add(m);
       let bb = new THREE.Box3().setFromObject(inner);
@@ -382,7 +401,7 @@ const DL_BOARDS = {
 export const BOARD_TUNE = DL_BOARDS; // test pages tweak these to line the squares up
 export function downloadedBoard(key) {
   const g = new THREE.Group(), spec = DL_BOARDS[key];
-  new GLTFLoader().loadAsync(spec.file).then((gltf) => {
+  loadGLTF(spec.file).then((gltf) => {
     const root = gltf.scene; root.updateMatrixWorld(true);
     const all = new THREE.Box3().setFromObject(root).getSize(new THREE.Vector3());
     const drop = []; // the marble model ships with chess pieces on it: keep only meshes as wide as the board

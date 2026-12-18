@@ -94,3 +94,55 @@ Only the footage and the music for 30 s, then one line.
 |---|---|---|
 | 0-30 s | best moments, cut to the beat: hop, look around, black piece in your face, capture, bench view, sets | (none) |
 | 30-35 s | board reveal | **Chess, if you could only see what your pieces see.** |
+
+---
+
+# Round 3: script 7 rebuilt to hook (2026-12-18)
+
+What changes: each one opens on tension (a loss, a gap, a number that moves), not on an explanation, and holds back a payoff until the end so people watch to the end. Every claim is shown in footage we record, so nothing is made up.
+
+## 7A · "What took my queen?" (cold open, rewind)
+
+| Time | Footage | Text |
+|---|---|---|
+| 0-3 s | inside the queen; she's taken and the camera drops to the bench | **That was my queen. I have no idea what took it.** |
+| 3-5 s | fast rewind effect | 30 seconds earlier |
+| 5-12 s | looking around inside a pawn | I built chess where you only see through your own pieces. |
+| 12-20 s | riding the queen forward, feeling safe | No bird's-eye view. Stockfish's moves stay hidden. |
+| 20-26 s | the capture again, now with the eerie music beat | Here it comes. |
+| 26-35 s | camera pulls up into the board view for the first time; the black bishop sitting 5 squares away is circled | **It was right there the whole time.** |
+
+## 7B · Live counter: 4 vs 64
+
+A number in the corner always shows how many squares you can see right now; it changes as you look around.
+
+| Time | Footage | Text |
+|---|---|---|
+| 0-3 s | split card: you vs Stockfish | **Me: 4 squares. Stockfish: all 64.** |
+| 3-12 s | looking around inside a pawn, counter ticking 4 → 7 → 3 | Chess, but you only see through your pieces. |
+| 12-20 s | jump to the queen, counter jumps to 19 | Better pieces see further. |
+| 20-28 s | black piece arrives from a direction showing 0 | The danger is always in the squares you can't see. |
+| 28-35 s | board view, all 64 lit | **How many moves would you last?** |
+
+## 7C · Comment bait: "Would you take it?"
+
+| Time | Footage | Text |
+|---|---|---|
+| 0-4 s | knight's view, a black pawn sitting free in front of it | **Free pawn. Would you take it?** |
+| 4-7 s | hold, the glowing square pulses | You can only see what your knight sees. |
+| 7-10 s | the knight takes it; a second later it is taken | **It was a trap.** |
+| 10-25 s | quick cuts: look around, jump pieces, Stockfish's moves hidden | No board view. Every piece sees a little. Stockfish sees all of it. |
+| 25-35 s | board reveal showing the trap | **I built this to find out how hard chess really is. Drop your guess: how many moves would you survive?** |
+
+## 7D · "I thought it'd be easy" (falling confidence)
+
+A small confidence bar in the corner drains as the game goes on.
+
+| Time | Footage | Text |
+|---|---|---|
+| 0-3 s | fast ride on a bishop | **I built chess where you only see through your pieces. I thought I'd be fine.** |
+| 3-9 s | calm look around | Move 3: easy. |
+| 9-16 s | a black piece appears out of nowhere | Move 9: where did that come from? |
+| 16-24 s | capture, bench view | Move 14: I can't see half my army. |
+| 24-30 s | game-over card | Move 21: checkmate. |
+| 30-35 s | board reveal | **Turns out the bird's-eye view is most of the game.** |

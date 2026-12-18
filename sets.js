@@ -355,7 +355,7 @@ export function ornateBoard(spec) {
   if (spec.rosette) for (const [x, z] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) { const r = rosette(spec.rosette); const c = s3 + 0.5; r.position.set(x * c, 0, z * c); g.add(r); }
   return g;
 }
-const STONE = (c, r = 0.18) => new THREE.MeshPhysicalMaterial({ color: c, roughness: r, clearcoat: 1, clearcoatRoughness: 0.06 });
+const STONE = (c, r = 0.18) => new THREE.MeshPhysicalMaterial({ color: c, roughness: Math.max(0.55, r), clearcoat: 0.35, clearcoatRoughness: 0.45 }); // honed marble: a mirror polish threw the sun back as a white blotch
 const BRASS = () => new THREE.MeshPhysicalMaterial({ color: 0xc9a050, metalness: 1, roughness: 0.32 });
 const GOLD = () => new THREE.MeshPhysicalMaterial({ color: 0xd9a744, metalness: 1, roughness: 0.28, clearcoat: 0.4 });
 export const BOARDS = {

@@ -387,9 +387,12 @@ function setLoaderWorld(id) { if (SETS[id]) $('ldWorld').textContent = `${SETS[i
 window.addEventListener('load-progress', () => {
   const all = [...LOADS.values()], busy = all.some((r) => !r.done);
   const mb = (b) => (b / 1e6 < 10 ? (b / 1e6).toFixed(1) : Math.round(b / 1e6));
-  const got = all.reduce((a, r) => a + r.loaded, 0), known = all.every((r) => r.total), tot = all.reduce((a, r) => a + (r.total || r.loaded), 0);
-  $('ldBar').style.width = (known && tot ? Math.min(100, (got / tot) * 100) : busy ? 35 : 100) + '%';
-  $('ldText').textContent = known && tot ? `${mb(got)} of ${mb(tot)} MB` : `${mb(got)} MB`;
+  // a gzipped file reports its compressed size but counts unpacked bytes, so its total can't be trusted once passed
+  const got = all.reduce((a, r) => a + r.loaded, 0), tot = all.reduce((a, r) => a + Math.max(r.total, r.loaded), 0);
+  const exact = all.every((r) => r.total && r.loaded <= r.total);
+  const pct = !busy ? 100 : tot ? Math.min(exact ? 100 : 92, (all.reduce((a, r) => a + (r.done ? 1 : r.total ? Math.min(1, r.loaded / r.total) : 0.3) * Math.max(r.total, r.loaded), 0) / tot) * 100) : 30;
+  $('ldBar').style.width = pct + '%';
+  $('ldText').textContent = exact && busy ? `${mb(got)} of ${mb(tot)} MB` : `${mb(got)} MB downloaded`;
   clearTimeout(loader.timer);
   if (busy) { if (!$('loader').classList.contains('on')) loader.timer = setTimeout(() => $('loader').classList.add('on'), 250); } // cached loads finish before it shows
   else loader.timer = setTimeout(() => { $('loader').classList.remove('on'); LOADS.clear(); }, 300);

@@ -12,7 +12,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 import { mergeVertices } from './vendor/three-addons/utils/BufferGeometryUtils.js';
 import { makeWorlds, loadPack, unmirror } from './worlds.js?v=22';
-import { PLAYLISTS } from './vendor/music/playlists.js?v=2';
+import { PLAYLISTS } from './vendor/music/playlists.js?v=3';
 
 // ---------- download progress (drives the loading spinner in index.html) ----------
 export const LOADS = new Map(); // url -> { loaded, total, done }

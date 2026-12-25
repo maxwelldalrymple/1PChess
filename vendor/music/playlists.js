@@ -539,6 +539,10 @@ export const PLAYLISTS = {
   {
    "file": "./vendor/music/venice/05.m4a",
    "title": "Vivaldi · Winter, Largo"
+  },
+  {
+   "file": "./vendor/music/venice/06.m4a",
+   "title": "Vivaldi · Mandolin Concerto in C"
   }
  ],
  "jade": [
@@ -571,6 +575,10 @@ export const PLAYLISTS = {
   {
    "file": "./vendor/music/nutcracker/01.m4a",
    "title": "Tchaikovsky · Dance of the Sugar Plum Fairy"
+  },
+  {
+   "file": "./vendor/music/nutcracker/02.m4a",
+   "title": "Tchaikovsky · Waltz of the Flowers"
   },
   {
    "file": "./vendor/music/nutcracker/03.m4a",

@@ -373,7 +373,8 @@ const hlGroup = new THREE.Group(); scene.add(hlGroup);
 // ---------- piece models (see sets.js) ----------
 let boardPick = {}; // chosen board per set (save state)
 { const q = new URLSearchParams(location.search).get('board'); if (q) boardPick = new Proxy({}, { get: () => q }); }
-let SET = 'staunton', M = SETS.staunton.mats();
+const WORLD = (() => { const w = new URLSearchParams(location.search).get('world'); return Object.hasOwn(SETS, w || '') ? w : null; })(); // share links: ?world=nutcracker opens straight in that world
+let SET = WORLD || 'staunton', M = SETS[SET].mats();
 function makePiece(type, color) {
   const g = SETS[SET].piece(type, color, M);
   g.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
@@ -774,7 +775,7 @@ function newGame(fresh = true) {
 
 function restore(sv) {
   if (sv.boards && !new URLSearchParams(location.search).get('board')) boardPick = sv.boards;
-  applySet(sv.set || 'staunton');
+  applySet(WORLD || sv.set || 'staunton');
   game = new Chess(sv.fen); busy = false; revealed = false; pieceAnims = [];
   graves = sv.graves || { w: [], b: [] }; moveLog = sv.moveLog || [];
   $('announce').checked = !!sv.announce; // (was stuck inside a comment, so it never restored)
@@ -1009,7 +1010,7 @@ var music = {
   // fades run on the browser's audio thread (Web Audio gain ramps), so they keep going while the page is busy
   // loading 3D models. JS-timer fades stalled there and left the new track silent for seconds.
   preload() {
-    let first = SET; try { first = JSON.parse(localStorage.getItem('observable-chess-save'))?.set || SET; } catch {}
+    let first = SET; if (!WORLD) try { first = JSON.parse(localStorage.getItem('observable-chess-save'))?.set || SET; } catch {}
     this.ctx = new (window.AudioContext || window.webkitAudioContext)();
     const ids = Object.keys(SETS).filter((k) => this.list(k).length).sort((x, y) => (y === first) - (x === first));
     for (const id of ids) {
@@ -1129,7 +1130,7 @@ startStockfish();
 performance.mark('startModels');
 { // load only what the first screen needs: the saved (or requested) set's pieces and room, in parallel
   const q = new URLSearchParams(location.search);
-  let first = q.get('shot') || q.get('lineup'); if (!first) { try { first = JSON.parse(localStorage.getItem(SAVE))?.set; } catch {} }
+  let first = q.get('shot') || q.get('lineup') || WORLD; if (!first) { try { first = JSON.parse(localStorage.getItem(SAVE))?.set; } catch {} }
   if (!SETS[first]) first = 'staunton';
   ensureScenery(first);
   await loadModels(first);

@@ -6,13 +6,17 @@ Switch pieces to look around, watch Black's moves from where you stand, and try 
 **Play:** https://maxwelldalrymple.github.io/1PChess/
 
 ## Worlds
-Four sets, each in its own room with its own playlist (15 songs, shuffled):
+19 worlds, each with its own room, pieces and board. The first four have their own playlists (15 songs, shuffled); the new ones borrow the closest one for now.
 - **King's Hall**: Lewis medieval pieces, medieval music
 - **Parthenon**: Greek gods in gold and silver, Satie, Gluck and ancient Greek music
 - **Library**: boxwood Staunton, Bach's Goldberg Variations
 - **Drawing Room**: rosewood Staunton, Chopin nocturnes
+- **Space**: Orbital Station, Lunar Base, Black Hole Observatory
+- **Myth and history**: Pharaoh's Temple, Shogun's Castle, Jade Pyramid, Venetian Masquerade
+- **Fantasy**: The Abyss, Through the Looking-Glass, Ice Palace, Enchanted Forest, Sky Galleon, The Nutcracker, Haunted Manor
+- **City**: Neon Alley
 
-Each world has three boards: its own ornate board, a marble board with gold letters, and an onyx board.
+Every world offers three boards: its own ornate board, a marble board with gold letters, and an onyx board.
 
 ## Controls
 | Key | Action |

@@ -283,7 +283,7 @@
 <script type="module">
 import * as THREE from 'three';
 import { Chess } from './rules.js';
-import { SETS, loadModels, ensureModels, modelsReady, modelBoard, loadBackdrop, LOADS } from './sets.js?v=18';
+import { SETS, loadModels, ensureModels, modelsReady, modelBoard, loadBackdrop, LOADS } from './sets.js?v=40';
 import { RoomEnvironment } from './vendor/three-addons/RoomEnvironment.js';
 
 // ---------- constants ----------
@@ -312,7 +312,7 @@ scene.fog = new THREE.Fog(0x5d6b7a, 9, 26);
 const camera = new THREE.PerspectiveCamera(72, innerWidth / innerHeight, 0.02, 400);
 camera.rotation.order = 'YXZ';
 
-scene.add(new THREE.HemisphereLight(0xdde6f0, 0x3a2e22, 0.9));
+const hemi = new THREE.HemisphereLight(0xdde6f0, 0x3a2e22, 0.9); scene.add(hemi);
 const sun = new THREE.DirectionalLight(0xfff1dd, 1.6);
 sun.position.set(4, 10, 3);
 sun.castShadow = true;
@@ -402,7 +402,7 @@ function ensureScenery(id) {
   applySet.scenery = applySet.scenery || {};
   if (SETS[id]?.backdrop && !(id in applySet.scenery)) {
     applySet.scenery[id] = null;
-    loadBackdrop(SETS[id].backdrop).then((g) => { applySet.scenery[id] = g; scene.add(g); g.visible = SET === id; performance.mark('scenery-' + id); });
+    loadBackdrop(SETS[id].backdrop).then((g) => { if (SETS[id].extra) g.add(SETS[id].extra()); applySet.scenery[id] = g; scene.add(g); g.visible = SET === id; performance.mark('scenery-' + id); });
   }
 }
 function applySet(id) {
@@ -421,6 +421,10 @@ function applySet(id) {
   // scenery: per-set backdrop models (loaded once, on first use); the plain pillars only when a set has none
   const vw = SETS[id].view || {};
   scene.fog.near = vw.fog === null ? 1e4 : (vw.fog || [9, 26])[0]; scene.fog.far = vw.fog === null ? 2e4 : (vw.fog || [9, 26])[1];
+  { // each world lights itself; the original four keep the default light
+    const L = { sun: [0xfff1dd, 1.6], sunAt: [4, 10, 3], hemi: [0xdde6f0, 0x3a2e22, 0.9], env: 0.55, ...vw.light };
+    sun.color.set(L.sun[0]); sun.intensity = L.sun[1]; sun.position.set(...L.sunAt); hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2]; scene.environmentIntensity = L.env;
+  }
   floor.visible = !vw.hideFloor; floor.material.color.set(vw.ground ?? 0x3b3530);
   for (const [k, g] of Object.entries(applySet.scenery)) if (g) g.visible = k === id;
   for (const p of pillars) p.visible = !SETS[id].backdrop;
@@ -1111,6 +1115,7 @@ function frameLoop(now) {
   } else {
     camera.rotation.set(pitch, yaw, 0);
   }
+  { const s = applySet.scenery?.[SET]; if (s) { s.userData.live ||= (() => { const a = []; s.traverse((o) => o.userData.tick && a.push(o)); return a; })(); for (const o of s.userData.live) o.userData.tick(now / 1000); } } // stars, snow, flames
   $('needle').style.transform = `rotate(${-yaw}rad)`;
   renderer.render(scene, camera);
   requestAnimationFrame(frameLoop);
@@ -1120,7 +1125,6 @@ startStockfish();
 { // soft studio reflections so wood polish and metal read properly
   const pm = new THREE.PMREMGenerator(renderer);
   scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.environmentIntensity = 0.55;
 }
 performance.mark('startModels');
 { // load only what the first screen needs: the saved (or requested) set's pieces and room, in parallel
@@ -1170,6 +1174,16 @@ if (LINEUP) {
   camera.position.set(0, 0.8, 3.1); camera.fov = 45; camera.updateProjectionMatrix();
 }
 requestAnimationFrame(frameLoop);
+// ?film: handles for recording demo videos headless (democlip). Off in normal play.
+if (new URLSearchParams(location.search).has('film')) window.__film = {
+  THREE, scene, camera, renderer, hlGroup, sun, get game() { return game; }, get eye() { return EYE; }, inhabit, playerMove, sqPos,
+  toast, applySet, SETS, get me() { return { sq: mySq, yaw, pitch, busy, aim: aimIdx, legal: legal.map((m) => m.to) }; }, get log() { return moveLog.map((m) => m.san); },
+  set engine(f) { engineMove = f; }, ready: (id) => !!(applySet.scenery || {})[id],
+  mesh: (sq) => meshAt.get(sq), showAll() { mySq = null; viewSq = null; rebuildPieces(); hlGroup.clear(); },
+  look(y, p) { yaw = y; pitch = p; },
+  ui(on) { for (const id of ['hud', 'roster', 'help', 'side', 'compass', 'cross', 'toast', 'over']) $(id).style.display = on ? '' : 'none'; },
+  reveal() { busy = true; revealed = true; revealT0 = performance.now(); viewSq = null; mySq = null; hlGroup.clear(); rebuildPieces(); },
+};
 </script>
 </body>
 </html>

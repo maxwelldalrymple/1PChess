@@ -9,6 +9,111 @@
 - `backdrops/drawing_room.glb`: "The Great Drawing Room" by The Hallwyl Museum (@TheHallwylMuseum), Sketchfab. CC BY 4.0. https://sketchfab.com/3d-models/feb9ad17e042418c8e759b81e3b2e5d7
 - `backdrops/temple/`: "Greek Temple" by cmzw, Sketchfab. CC BY 4.0. https://sketchfab.com/3d-models/ebebc093bfe0483b8e8604d41a988c6f
 
+## The 15 new worlds (`vendor/models/worlds/`, all from Sketchfab)
+Changed for the game: fewer polygons, smaller textures, new colours for the two sides, and parts removed or patched. Some models are used in two worlds (the lunar pawn, Venice's glass set, neon's queen-, robot- and fox-based pieces).
+
+### Orbital Station (`orbital/`)
+- king: "ISS" by uperesito (@uperesito). CC BY 4.0. https://sketchfab.com/3d-models/813f5b296e584c26bf386ca39de6c3d4
+- queen: "Dark Astronaut" by Charles Cloutier (@Allastar). CC BY 4.0. https://sketchfab.com/3d-models/1b2d325edc814d068e920add2ecc8a32
+- knight: "X-1 Micro Shuttle" by pandoraskitten (@pandoraskitten). CC BY 4.0. https://sketchfab.com/3d-models/4047b723101a422694f88642d7a7d73f
+- bishop: "Satellite Comms" by Duane's Mind (@duanesmind). CC BY 4.0. https://sketchfab.com/3d-models/4be56951da39429a963ee12140bbff57
+- rook: "space maintenance robot" by C-イン (@C-in). CC BY 4.0. https://sketchfab.com/3d-models/a612ed4feea14fc390beeb3a47943054
+- pawn: "Astronaut" by IvanPetrov (@IvanPetrov). CC BY 4.0. https://sketchfab.com/3d-models/d5a16f7ec11c4b1d876059cbf6adbf56
+- room: "Sci-Fi Hanger" by dylanheyes (@dylanheyes). CC BY 4.0. https://sketchfab.com/3d-models/8f10be0e8b5644e1845a2a5f12af5d6c
+
+### Lunar Base (`lunar/`)
+- king: "Apollo 11 Lunar Module - 1969" by NINATOR (@NINATOR). CC BY 4.0. https://sketchfab.com/3d-models/88cac6203b1c4860a269b674f6657105
+- queen: "Rust Space Suit" by Homeless_Models (@hl_models). CC BY 4.0. https://sketchfab.com/3d-models/c9b05b4878d64c68945ba8858c523a68
+- rook: "Apollo | Saturn V Launch Vehicle" by devPilot (@devPilot0615). CC BY 4.0. https://sketchfab.com/3d-models/7c61146069134981a84dc7ed951609a0
+- knight: "Lunar Rover" by SixSong (@SixSong). CC BY 4.0. https://sketchfab.com/3d-models/194fd1cb8a234e3bb765ffe326081822
+- bishop: "Flag Pole" by fasky (@fasky). CC BY 4.0. https://sketchfab.com/3d-models/3712dccc2741460ead3b4e5aa7f639f8
+- room: "Moon Terrain" by abhayexe (@abhayexe). CC BY 4.0. https://sketchfab.com/3d-models/379fb87fe8b6412c881b9b2f8dc8a8f7
+
+### Black Hole Observatory (`blackhole/`)
+- pieces: "Glass Chess Board" by K- (@K-). CC BY 4.0. https://sketchfab.com/3d-models/b9caf24c4a8e4252be60198e7f55dade
+- room: "Sci-Fi Spaceship Bridge" by dylanheyes (@dylanheyes). CC BY 4.0. https://sketchfab.com/3d-models/aaa5259e54e14c79936df3d127644287
+
+### The Abyss (`abyss/`)
+- king: "Nautilus" by Chenchanchong (@Chenchanchong). CC BY 4.0. https://sketchfab.com/3d-models/e5b5085369674ed28354d2a08f027d91
+- queen: "Jellyfish" by Truhvanor (@truhvanor). CC BY 4.0. https://sketchfab.com/3d-models/d9262b63d7e042c0a455dc5d84cda1f9
+- knight: "Seahorse" by Jevgeny Seiler (@ndrakey). CC BY 4.0. https://sketchfab.com/3d-models/a38c0b0536d345ee86c883c931ad33c8
+- bishop: "Horse Conch Shell" by jblock (@jblock). CC BY 4.0. https://sketchfab.com/3d-models/1ca90c233cfd4fa0bd52077b37efde97
+- rook: "Dancing Crab - Uca Mjoebergi" by Bohdan Lvov (@ostapblendercg). CC BY 4.0. https://sketchfab.com/3d-models/280863886fee409ab3c8168f07caa89f
+- pawn: "Asteroid: starfish or seastar" by Digital Atlas of Ancient Life (@DigitalAtlasOfAncientLife). CC0. https://sketchfab.com/3d-models/32de6a92ad104e20aaa841c8e3eef93f
+- room: "Vasa, the upper gun deck" by SWEDISH NATIONAL MUSEUMS, MTF (@maritima). CC BY 4.0. https://sketchfab.com/3d-models/98286416bd00406daf027167053362a9
+
+### Through the Looking-Glass (`looking/`)
+- pieces: "Realistic 3D Chess Pieces (Blender)" by ronildo.facanha (@ronildo.facanha). CC BY 4.0. https://sketchfab.com/3d-models/fbb81d5dc8854f41b6e2db6673daefb3
+- room: "An afternoon in a Persian Garden" by Shahriar Shahrabi (@shahriyarshahrabi). CC BY 4.0. https://sketchfab.com/3d-models/b13afbaf1aae4f6aad03aaa081ce471e
+
+### Pharaoh's Temple (`egypt/`)
+- pieces: "Ancient Egypt Pack" by suspishus (@suspishus). CC BY 4.0. https://sketchfab.com/3d-models/a04604cf286242819f01b16395f23cd0
+- room: "Egyptian Temple" by CG BANG! (@CGbang). CC BY 4.0. https://sketchfab.com/3d-models/c46e7c4460ab4bea9628823a037068ed
+
+### Shogun's Castle (`shogun/`)
+- pieces: "Samurai chess" by 3DWorkbench (@3DWorkbench). CC BY 4.0. https://sketchfab.com/3d-models/42df7109df04494195b749dfb154542e
+- room: "Zen Japanese Tea House with Go Board" by winters810 (@winters810). CC BY 4.0. https://sketchfab.com/3d-models/a1e95e5efee349a693f30eda32401aef
+
+### Neon Alley (`neon/`)
+- king: "Humanoid robot Ai" by 3dUVpro (@3dUVpro). CC BY 4.0. https://sketchfab.com/3d-models/e5de866d076646be8f20c610fefbbbcf
+- queen: "Medical Android" by efforya (@efforya). CC BY 4.0. https://sketchfab.com/3d-models/c856a602428944a98f222c83658222a4
+- pawn: "Police Drone" by Tom F (@ROSEFALL). CC BY 4.0. https://sketchfab.com/3d-models/7f014be2705844c49152bfa1eb66fd86
+- room: "Japanese street at night" by AFX/CGMotion 3DModel Maker (@afx_cgmotion). CC BY 4.0. https://sketchfab.com/3d-models/fb1bdcd71a5544d699379d2d13dd1171
+
+### Ice Palace (`ice/`)
+- room: "Crystal Cave Meditation - Free Download" by Laurie Annis (@laurieannis). CC BY 4.0. https://sketchfab.com/3d-models/b1af78254afb45b798f259c6d881194e
+
+### Enchanted Forest (`forest/`)
+- king: "King of The Forest" by Adam Beamish (@earthen). CC BY 4.0. https://sketchfab.com/3d-models/0705a4448ac844a28b1f42015a673c85
+- queen: "Owl Wood Statue 3D Scan" by grafi (@zdenkoroman). CC BY 4.0. https://sketchfab.com/3d-models/23cf22513fb74958bdbcf32b7e372c36
+- bishop: "Cirilha - The Keeper" by Katharina Alexander (@Mondpanther). CC BY 4.0. https://sketchfab.com/3d-models/15aa0ba566cf4af5abd5b0971ba5df18
+- knight: "Kitsune Fox Shrine Statue" by Sahir Virmani (@sahirvirmani). CC BY 4.0. https://sketchfab.com/3d-models/b51e4bb527d749c38bfb6f964b2b9ead
+- rook: "Treeman" by DJMaesen (@bumstrum). CC BY 4.0. https://sketchfab.com/3d-models/e3a094316a8c4820a94d271afffe497c
+- pawn: "Truffle Man" by dotflare (@Dotflare). CC BY 4.0. https://sketchfab.com/3d-models/e41c6781e4854a1fbe5cdf24a0029aab
+- room: "[UPDATE] Dirt Road Through Forest" by 99.Miles (@99.Miles). CC BY 4.0. https://sketchfab.com/3d-models/c4676cdf7715484382400ff63faffd45
+
+### Sky Galleon (`sky/`)
+- king: "Chess King - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/c2948988191d4486bdff66b08120066f
+- queen: "Chess Queen - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/c18f6102c2bd4d05a886f8c885fea365
+- bishop: "Chess Bishop - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/0d62bd2d82004854bd7106386a17e902
+- knight: "Chess Knight - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/af15893eae324e03a6b90ba1142ffc49
+- rook: "Chess Rook - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/8134cd691207400c8c9e03246111b67a
+- pawn: "Chess Pawn - steampunk" by Brian Trepanier (@CMBC). CC BY 4.0. https://sketchfab.com/3d-models/bc1717a89a04444d83d654a125015d40
+- room: "THE GOLDEN HIND [FULL FURNISHED] COLOR" by Binkley-Spacetrucker (@Binkley-Piratepants). CC BY 4.0. https://sketchfab.com/3d-models/36adfcbf587f46c3b6200ae2708a8992
+
+### Venetian Masquerade (`venice/`)
+- masks: "Venetian Mask 1" by TetraVision (@TetraVision). CC BY 4.0. https://sketchfab.com/3d-models/df7119ee12c64cbe9c82e255c9471919
+- room: "The Billiards Room" by The Hallwyl Museum (Hallwylska museet) (@TheHallwylMuseum). CC BY 4.0. https://sketchfab.com/3d-models/79615d823a9149069dcd06c20bc9707f
+
+### Jade Pyramid (`jade/`)
+- king: "Aztec statuette" by Nelson Gonçalves (@nafergo). CC BY 4.0. https://sketchfab.com/3d-models/07b5d5f801164ee194d0bb5d5616b5c1
+- queen: "Mayan maize god" by yugengen (@yugengen). CC BY 4.0. https://sketchfab.com/3d-models/fe08b0db8171475eb16ba25255bd21ad
+- bishop: "Stone Mayan Statue" by curiousmagic (@curiousmagic). CC BY 4.0. https://sketchfab.com/3d-models/c0c8f92abf374efeb0c903e96dfbe46b
+- knight: "jaguar statue" by zung115 (@zung115). CC BY 4.0. https://sketchfab.com/3d-models/0f8a760e6f674b26987cd24b4ecc54a1
+- rook: "Mayan Octopus Statue" by curiousmagic (@curiousmagic). CC BY 4.0. https://sketchfab.com/3d-models/08895cda9ee049278b4c5ba3a91908d5
+- pawn: "Stone Mayan Turtle Statue" by curiousmagic (@curiousmagic). CC BY 4.0. https://sketchfab.com/3d-models/71cf56904ec74a3b8d8ad8834ce9e5ad
+- room: "Aztec Style Temple Kit" by Zaxel (@zaxel). CC BY 4.0. https://sketchfab.com/3d-models/c7c5c028570f4e90a88814d9264cc31e
+
+### The Nutcracker (`nutcracker/`)
+- king: "Nutcracker" by Julia Lemke (@julialemke). CC BY 4.0. https://sketchfab.com/3d-models/bb182cd70cd244b291ba0e3020f132ce
+- queen: "Metal Music Box Ballerina (1 of 2 items)" by RebeckDragon (@Rab9j). CC BY 4.0. https://sketchfab.com/3d-models/0d2b7c50beaf445d96f1ec54e1337ecf
+- bishop: "Jack-In-The-Box" by Tesni Evans (@TesniE). CC BY 4.0. https://sketchfab.com/3d-models/fc0b76b3381246298c5a75bb79b69c19
+- knight: "Rocking Horse" by mervemacit (@mervemacit). CC BY 4.0. https://sketchfab.com/3d-models/cef5f4c0aece4e8f8d670c0f27114d69
+- rook: "A Toy Drum L" by stefanorivera (@stefanorivera). CC BY 4.0. https://sketchfab.com/3d-models/f0250b895b7147ae9073bb0c66d3b998
+- pawn: "Nutcracker" by samhres (@samhres). CC BY 4.0. https://sketchfab.com/3d-models/fc5fa9d1c30b43cca04d19826f183d12
+- tree: "Christmas Tree 2" by rhcreations (@rhcreations). CC BY 4.0. https://sketchfab.com/3d-models/7529dc05f04847b798f2ee89bc4dd5ca
+- snow globe: "Snow Globe" by celestial fox (@celestialfox). CC BY 4.0. https://sketchfab.com/3d-models/090bfce9ce394b11bcef261636827b94
+- room: "Modular Vintage Living Room - Game Ready PBR" by Renend Studio (@RenendStudio). CC BY 4.0. https://sketchfab.com/3d-models/d83c3f837bae4c9aa52fafc476500386
+
+### Haunted Manor (`haunted/`)
+- king: "Grim Reaper with Golden Angel Dark Wings" by Pigcraft (@s8819296). CC BY 4.0. https://sketchfab.com/3d-models/a75eab6631274808956acf6098ae4e39
+- queen: "Weeping Angel Statue" by ItsKrish7 (@ItsKrish7). CC BY 4.0. https://sketchfab.com/3d-models/35a940c0b7014dd787a08349bd0cb272
+- bishop: "Cloth Ghost" by ANDRE (@andrey.sk). CC BY 4.0. https://sketchfab.com/3d-models/f4fc1cd448c04a809d106975cfa7011b
+- knight: "Four Horsemen (1/4) : Death" by Spinnee (@Spinnee). CC BY 4.0. https://sketchfab.com/3d-models/fc20fa19737a43a3b3a1e9d06fd70805
+- rook: "Tombstones" by Tiago Lopes (@drobluda). CC BY 4.0. https://sketchfab.com/3d-models/047c28dfd28f4f9eb630bfd42dfeb910
+- pawn: "skeleton" by sanik.pdo (@sanik.pdo). CC BY 4.0. https://sketchfab.com/3d-models/aad392aff87246179789ac23063856a6
+- room: "St Pancras New Church Crypt" by artfletch (@artfletch). CC BY 4.0. https://sketchfab.com/3d-models/85c68a9125f946af8f5102bb426e2f86
+
 ## Music (vendor/music/, all from Wikimedia Commons)
 - lewis.ogg: "Estampie Retrové" (Robertsbridge Codex, 14th c.), performed by Metzner. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Estampie_Retrove_Robertsbridge.ogg
 - greek.ogg: "Epitaph of Seikilos" (ancient Greek song). CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Ο_Επιτάφιος_του_Σεῖκιλου_-_Epitaph_of_Seikilos.ogg

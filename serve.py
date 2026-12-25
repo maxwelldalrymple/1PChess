@@ -4,7 +4,7 @@ import http.server, functools, os
 class H(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         p = self.path.split('?')[0]
-        if p.startswith(('/vendor/', '/previews/')):
+        if p.startswith(('/vendor/', '/previews/')) and not p.startswith('/vendor/models/worlds/'):  # worlds are still being refitted: always fresh
             self.send_header('Cache-Control', 'public, max-age=604800, immutable')
         else:
             self.send_header('Cache-Control', 'no-cache')

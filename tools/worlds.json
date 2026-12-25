@@ -1,0 +1,406 @@
+{
+ "orbital": {
+  "k": {
+   "tilt": [
+    0,
+    0,
+    90
+   ],
+   "turn": 90,
+   "w": 0.95,
+   "faces": 40000
+  },
+  "q": {},
+  "b": {},
+  "n": {
+   "pre": 45,
+   "tilt": [
+    -65,
+    0,
+    0
+   ],
+   "h": 0.95
+  },
+  "r": {},
+  "p": {
+   "arms": 65
+  },
+  "scene": {
+   "scene": true,
+   "tex": 1024
+  },
+  "hangar": {
+   "scene": true
+  }
+ },
+ "lunar": {
+  "k": {
+   "faces": 40000
+  },
+  "q": {
+   "arms": 30
+  },
+  "r": {
+   "stack": 3
+  },
+  "n": {},
+  "b": {
+   "src": "1pcw-orbital-b.glb"
+  },
+  "scene": {
+   "scene": true,
+   "faces": 300000
+  }
+ },
+ "blackhole": {
+  "k": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_88$",
+   "upright": true,
+   "turn": 90
+  },
+  "q": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_74$"
+  },
+  "b": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_84$"
+  },
+  "n": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_80$",
+   "turn": -90
+  },
+  "r": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_76$"
+  },
+  "p": {
+   "src": "1pcw-blackhole-set.glb",
+   "keep": "^Object_58$"
+  },
+  "scene": {
+   "scene": true,
+   "drop": "Backdrop"
+  }
+ },
+ "abyss": {
+  "k": {
+   "mirror": "-y",
+   "turn": -90,
+   "h": 1.3,
+   "w": 0.95,
+   "faces": 30000,
+   "overlap": 0.4
+  },
+  "q": {
+   "tilt": [
+    20,
+    0,
+    35
+   ],
+   "faces": 40000,
+   "w": 0.9
+  },
+  "n": {
+   "turn": 180
+  },
+  "b": {
+   "tilt": [
+    0,
+    0,
+    -75
+   ]
+  },
+  "r": {
+   "drop": "(?i)plane|ground|floor",
+   "turn": 180
+  },
+  "p": {
+   "turn": -90
+  },
+  "scene": {
+   "scene": true,
+   "tex": 4096,
+   "bleed": true,
+   "weld": true,
+   "faces": 450000
+  }
+ },
+ "looking": {
+  "k": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_28$"
+  },
+  "q": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_26$"
+  },
+  "b": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_24$"
+  },
+  "n": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_18$",
+   "turn": 90
+  },
+  "r": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_20$"
+  },
+  "p": {
+   "src": "1pcw-looking-set.glb",
+   "keep": "^Object_22$"
+  },
+  "scene": {
+   "scene": true,
+   "tex": 2048
+  }
+ },
+ "egypt": {
+  "k": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^Khafre_Khafre",
+   "turn": -90
+  },
+  "q": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^Cleopatra_Cleo",
+   "turn": -90
+  },
+  "b": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^Khonsu_Khonsu",
+   "turn": -90
+  },
+  "n": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^Ramses_II_Ramses",
+   "turn": -90
+  },
+  "r": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^Ramses_III_Ramses",
+   "turn": -90
+  },
+  "p": {
+   "src": "1pcw-egypt-set.glb",
+   "keep": "^StewardAu_",
+   "turn": -90
+  },
+  "scene": {
+   "scene": true,
+   "tex": 2048
+  }
+ },
+ "shogun": {
+  "k": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_K_2"
+  },
+  "q": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_F_2"
+  },
+  "b": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_O1_2"
+  },
+  "n": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_D1_2",
+   "w": 0.92
+  },
+  "r": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_B1_2"
+  },
+  "p": {
+   "src": "1pcw-shogun-set.glb",
+   "keep": "^b_P1_2"
+  },
+  "scene": {
+   "scene": true,
+   "drop": "^Object_(18|20|24|26|28)\\."
+  }
+ },
+ "neon": {
+  "k": {},
+  "q": {
+   "turn": -90
+  },
+  "b": {
+   "src": "1pcw-orbital-q.glb"
+  },
+  "n": {
+   "src": "1pcw-forest-n.glb",
+   "drop": "shrine_statue"
+  },
+  "r": {
+   "src": "1pcw-orbital-r.glb"
+  },
+  "p": {
+   "turn": 180,
+   "h": 0.9
+  },
+  "scene": {
+   "scene": true,
+   "tex": 1024
+  }
+ },
+ "forest": {
+  "k": {
+   "w": 0.98,
+   "weld": true,
+   "faces": 60000
+  },
+  "q": {},
+  "b": {},
+  "n": {
+   "h": 1.05
+  },
+  "r": {},
+  "p": {
+   "bind": false,
+   "turn": -20
+  },
+  "scene": {
+   "scene": true,
+   "tex": 1024
+  }
+ },
+ "sky": {
+  "k": {
+   "turn": -90,
+   "w": 0.95,
+   "weld": true,
+   "faces": 30000
+  },
+  "q": {
+   "turn": -90,
+   "weld": true,
+   "faces": 30000
+  },
+  "b": {
+   "src": "1pcw-sky-n.glb",
+   "turn": -70,
+   "weld": true,
+   "faces": 30000
+  },
+  "n": {
+   "src": "1pcw-sky-b.glb",
+   "turn": -110,
+   "w": 0.88,
+   "weld": true,
+   "faces": 30000
+  },
+  "r": {
+   "weld": true,
+   "faces": 30000
+  },
+  "p": {
+   "turn": -90,
+   "w": 0.9,
+   "weld": true,
+   "faces": 30000
+  },
+  "scene": {
+   "scene": true,
+   "tex": 2048
+  }
+ },
+ "venice": {
+  "scene": {
+   "scene": true,
+   "tex": 2048,
+   "weld": true,
+   "bleed": true
+  },
+  "mask": {
+   "h": 1,
+   "w": 1,
+   "faces": 30000,
+   "weld": true
+  }
+ },
+ "haunted": {
+  "scene": {
+   "scene": true,
+   "tex": 4096,
+   "weld": true,
+   "bleed": true,
+   "faces": 500000
+  },
+  "k": {
+   "turn": -90,
+   "w": 0.98,
+   "weld": true
+  },
+  "q": {},
+  "b": {
+   "weld": true
+  },
+  "n": {
+   "w": 0.98,
+   "h": 1.1
+  },
+  "r": {
+   "keep": "defaultMaterial\\.002"
+  },
+  "p": {
+   "weld": true
+  }
+ },
+ "jade": {
+  "k": {},
+  "q": {},
+  "b": {},
+  "n": {},
+  "r": {
+   "turn": 90
+  },
+  "p": {},
+  "scene": {
+   "scene": true,
+   "tex": 1024
+  }
+ },
+ "nutcracker": {
+  "k": {},
+  "q": {},
+  "b": {
+   "turn": -90
+  },
+  "n": {
+   "turn": -90,
+   "w": 0.95
+  },
+  "r": {
+   "h": 0.66
+  },
+  "p": {},
+  "tree": {
+   "h": 1,
+   "w": 9,
+   "faces": 76000
+  },
+  "globe": {
+   "h": 1,
+   "w": 9,
+   "faces": 71100
+  },
+  "scene": {
+   "scene": true,
+   "tex": 2048,
+   "maxx": 0.34
+  }
+ },
+ "ice": {
+  "scene": {
+   "scene": true,
+   "tex": 2048
+  }
+ }
+}

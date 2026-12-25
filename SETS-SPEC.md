@@ -71,3 +71,15 @@ Photos are in `references/`. There are 6 photos and 5 sets, because photos 3 and
 - **Greek set, final backdrop (2026-12-17):** the owner rejected the Colosseum, so the game now takes place inside cmzw's Parthenon-style Doric temple (`backdrops/temple/`), with the colonnade all round. The floor is found with `floorRay` cast from half the temple's height, so the ray starts under the roof. The Colosseum and Acropolis files are kept but no longer used.
 - (2026-12-18) A board test switched every world's board in the live page and saved over the owner's board choices; restoring the save on that same page didn't stick, because the page saved again afterwards. Rule: settings tests run in `?shot` mode (it never saves) or through the `?board=` URL override. If a live-page test is unavoidable, restore the backed-up save from a `?shot` page and read it back to confirm.
 - (2026-12-18) The glare fix softened the textured boards (`surface()`), but the Greek board's plain `STONE` material kept its mirror polish, and the glare was still there on the live site. Rule: a material fix covers every material of that kind. Grep all `MeshPhysicalMaterial` definitions, and check a low view toward the sun on every world, not just the one in the report.
+- **Every scene surrounds the player** (owner, 2026-12-24): the board stands inside it, with something to see in every direction, like the King's Hall and the Parthenon. Never a model seen from outside, a cut-away room or a diorama. Before downloading, open a large preview of each scene, not a small thumbnail. After fitting, take a shot from the board's centre in all four directions.
+
+## Rules for downloaded worlds (each one came from a mistake, 2026-12-24)
+1. **Play inside.** A room must surround the board. Check all four directions from the board's centre with `tools/sheet.js`; no side may end in empty sky or a floating edge. Close an open side with `twin`, `ground()` or a window.
+2. **Mirror floors.** Some files carry a reflection value of 1000, which turns floors white. Every world file goes through `unmirror()`, and floors get `matte()`.
+3. **Stale files.** `serve.py` must not tell the browser to keep `vendor/models/worlds/` forever, or a refitted model never shows up.
+4. **Folded figures.** If a rigged model comes in curled up, use `bind: false` in `tools/worlds.json`.
+5. **Scan holes.** Photo scans need `weld: true`: it joins seams before thinning, patches pinholes and mends stretched triangles. To tell holes from dark texture, paint the background magenta.
+6. **Shared materials.** Change each material once (`mats()`), never once per mesh, or a tint multiplies itself to black.
+7. **Dark scans.** Brighten with `lift()`; multiplying the colour does nothing when the picture sits in the glow channel.
+8. **Things on the board.** Lamps, masts and tables that stand or hang where the board goes are removed with `cut`, and bumps are pressed down with `flat`.
+9. **No copied game models.** Skip files that were ripped from games or films, whatever licence the page claims.

@@ -11,6 +11,7 @@ export const ROSE_KNIGHT = [[0.185, 1.1], [0.184, 1.092], [0.187, 1.084], [0.408
 import * as THREE from 'three';
 import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 import { mergeVertices } from './vendor/three-addons/utils/BufferGeometryUtils.js';
+import { makeWorlds, loadPack, unmirror } from './worlds.js?v=22';
 import { PLAYLISTS } from './vendor/music/playlists.js?v=1';
 
 // ---------- download progress (drives the loading spinner in index.html) ----------
@@ -82,9 +83,10 @@ async function loadLewis() {
     LEWIS.ready = 'kqbnrp'.split('').every((t) => LEWIS.pieces[t + 'w'] && LEWIS.pieces[t + 'b']);
   } catch (e) { console.warn('Lewis model failed to load', e); }
 }
-function lewisPiece(type, c) {
+function lewisPiece(type, c, side) {
   const src = LEWIS.pieces[type + c];
   const mesh = src.clone();
+  if (side?.mat) { const m = (side.cached ||= side.mat()); mesh.traverse((o) => { if (o.isMesh) o.material = m; }); }
   mesh.position.set(0, 0, 0);
   mesh.scale.multiplyScalar(0.9 / LEWIS_SQ); // a little smaller so neighbours don't touch
   const g = new THREE.Group(); g.add(mesh);
@@ -141,7 +143,7 @@ export async function loadBackdrop(items) {
   await Promise.all(items.map(async (it) => {
     try {
       const gltf = await loadGLTF(it.file);
-      const m = gltf.scene;
+      const m = it.file.includes('/worlds/') ? unmirror(gltf.scene) : gltf.scene;
       const inner = new THREE.Group(); inner.add(m);
       let bb = new THREE.Box3().setFromObject(inner);
       const sz = bb.getSize(new THREE.Vector3());
@@ -151,7 +153,12 @@ export async function loadBackdrop(items) {
       if (it.floorRay) { // find the ground right under the board: cast straight down through the model's centre
         inner.updateMatrixWorld(true);
         const top = new THREE.Box3().setFromObject(inner).max.y * (it.rayFromFrac ?? 1) + 0.01; // under a roof: start inside
-        const hit = new THREE.Raycaster(new THREE.Vector3(...(it.rayAt || [0, 0])).setY(top).setZ((it.rayAt || [0, 0])[1]), new THREE.Vector3(0, -1, 0)).intersectObject(inner, true)[0];
+        const T = it.turn || 0, bx = -it.at[0], bz = -it.at[2], rayAt = it.rayAt || [bx * Math.cos(T) - bz * Math.sin(T), bx * Math.sin(T) + bz * Math.cos(T)];
+        const hit = new THREE.Raycaster(new THREE.Vector3(rayAt[0], top, rayAt[1]), new THREE.Vector3(0, -1, 0)).intersectObject(inner, true)[0];
+        if (hit && it.clear) for (let x = -it.clear; x <= it.clear; x += it.clear / 6) for (let z = -it.clear; z <= it.clear; z += it.clear / 6) { // bumpy ground: rest the board on the highest bump under it
+          const h2 = new THREE.Raycaster(new THREE.Vector3(rayAt[0] + x, top, rayAt[1] + z), new THREE.Vector3(0, -1, 0)).intersectObject(inner, true)[0];
+          if (h2 && h2.point.y > hit.point.y && h2.point.y - hit.point.y < (it.clearMax ?? 3)) hit.point.y = h2.point.y;
+        }
         if (hit) { m.position.y -= hit.point.y; console.log('backdrop ground under board at', hit.point.y.toFixed(2)); }
       }
       if (it.floorAuto) { // scans: stray bits hang below the floor, so find the floor as the busiest low height
@@ -168,14 +175,44 @@ export async function loadBackdrop(items) {
         m.position.y -= best;
         console.log('backdrop floor found at', best, 'of height', hi.toFixed(2));
       }
+      for (const box of it.cut || []) { // remove what stands or hangs over the board (a chandelier, a table). cut: list of [half width, half depth, from height, to height]
+        const [cx, cz, y0, y1] = box, T = it.turn || 0, v = new THREE.Vector3(); inner.updateMatrixWorld(true);
+        m.traverse((o) => {
+          if (!o.isMesh || !o.geometry.index) return;
+          const p = o.geometry.attributes.position, ix = o.geometry.index.array, bad = new Uint8Array(p.count), keep = []; let n = 0;
+          for (let i = 0; i < p.count; i++) {
+            v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld);
+            const x = v.x * Math.cos(T) + v.z * Math.sin(T) + it.at[0], z = -v.x * Math.sin(T) + v.z * Math.cos(T) + it.at[2];
+            if (Math.abs(x) < cx && Math.abs(z) < cz && v.y > y0 && v.y < y1) { bad[i] = 1; n++; }
+          }
+          if (!n) return;
+          for (let i = 0; i < ix.length; i += 3) if (!bad[ix[i]] && !bad[ix[i + 1]] && !bad[ix[i + 2]]) keep.push(ix[i], ix[i + 1], ix[i + 2]);
+          o.geometry.setIndex(keep);
+        });
+      }
+      if (it.flat) { // things lying where the board goes (billiard balls, stones, grass): press them down to the ground. flat: [half width, half depth, up to height]
+        const [fx, fz, fh] = it.flat, T = it.turn || 0, v = new THREE.Vector3(), inv = new THREE.Matrix4(); inner.updateMatrixWorld(true);
+        m.traverse((o) => {
+          if (!o.isMesh) return;
+          const p = o.geometry.attributes.position; inv.copy(o.matrixWorld).invert(); let hit = 0;
+          for (let i = 0; i < p.count; i++) {
+            v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld);
+            const x = v.x * Math.cos(T) + v.z * Math.sin(T) + it.at[0], z = -v.x * Math.sin(T) + v.z * Math.cos(T) + it.at[2];
+            if (Math.abs(x) < fx && Math.abs(z) < fz && v.y > 0 && v.y < fh) { v.y = -0.02; v.applyMatrix4(inv); p.setXYZ(i, v.x, v.y, v.z); hit++; }
+          }
+          if (hit) p.needsUpdate = true;
+        });
+      }
+      if (it.tune) it.tune(m, inner); // world-specific touch-ups (hide a table, recolour ice...)
       const outer = new THREE.Group(); outer.add(inner);
       outer.position.set(...it.at); outer.rotation.y = it.turn || 0;
       m.traverse((o) => {
         if (!o.isMesh) return;
-        if (it.unlit) { const old = o.material; o.material = new THREE.MeshBasicMaterial({ map: old.map, color: old.color, side: old.side, transparent: old.transparent, alphaTest: old.alphaTest }); }
+        if (it.unlit) { const old = o.material; o.material = new THREE.MeshBasicMaterial({ map: old.map || old.emissiveMap, color: !old.map && old.emissiveMap ? old.emissive : old.color, side: old.side, transparent: old.transparent, alphaTest: old.alphaTest }); }
         o.receiveShadow = !it.unlit;
       });
       root.add(outer);
+      if (it.twin) { const o2 = outer.clone(); o2.position.set(2 * it.twin[0] - it.at[0], it.at[1], 2 * it.twin[1] - it.at[2]); o2.rotation.y += Math.PI; root.add(o2); } // a half-open scene: a second copy turned round [x, z] closes the far side
       console.log('backdrop', it.file, 'raw size', sz.toArray().map((v) => +v.toFixed(2)));
     } catch (e) { console.warn('backdrop failed', it.file, e); }
   }));
@@ -624,3 +661,10 @@ export const SETS = {
   },
 };
 for (const id in SETS) if (SETS[id].music && PLAYLISTS[id]) SETS[id].playlist = [SETS[id].music, ...PLAYLISTS[id]];
+// the 15 extra worlds (worlds.js): each borrows the closest existing playlist until it has its own
+Object.assign(SETS, makeWorlds({ ornateBoard, downloadedBoard, lewisPiece }));
+for (const id in SETS) {
+  const w = SETS[id]; if (!w.playFrom) continue;
+  w.playlist = SETS[w.playFrom].playlist; w.music = w.playlist[0];
+  if (w.pack) { KEY[id] = 'pack-' + w.pack; LOADERS[id] = () => loadPack(w.pack, loadGLTF); } else { KEY[id] = 'lewis'; LOADERS[id] = () => loadLewis(); }
+}

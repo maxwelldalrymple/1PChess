@@ -11,6 +11,7 @@ Chess seen only through the eyes of your pieces, against Stockfish, in three.js.
 | Fit a downloaded model for the game | `tools/prep.py` with `tools/worlds.json`; look at it with `tools/look.py`, `tools/plan.py` (floor plan) and `tools/sheet.js` (8 in-game views) |
 | Where the worlds' models came from | [THEMES-IDEAS.md](THEMES-IDEAS.md), [NEW-WORLDS-ASSETS.md](NEW-WORLDS-ASSETS.md) |
 | Music | [MUSIC-PLAYLISTS.md](MUSIC-PLAYLISTS.md) |
+| Icon (gold pawn with an eye for a head) | `icon.svg` is the master; `favicon.ico` (16-256 px, simpler drawing at 16 and 32) and `apple-touch-icon.png` are made from it |
 | Demo videos | [DEMO-CHECKLIST.md](DEMO-CHECKLIST.md), [VIDEO-SCRIPTS.md](VIDEO-SCRIPTS.md) |
 
 - Run: `python3 serve.py`, then http://localhost:8765 (tmux session `chess-server`). It does not work opened as a file.

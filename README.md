@@ -1,3 +1,5 @@
+<img src="./icon.svg" width="96" alt="1st Person Chess icon: a gold pawn with an eye for a head">
+
 # 1st Person Chess (1PChess)
 
 Chess against Stockfish 17.1 where you never see the whole board: you only see through the eyes of the piece you are on.

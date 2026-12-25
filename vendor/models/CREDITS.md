@@ -114,7 +114,7 @@ Changed for the game: fewer polygons, smaller textures, new colours for the two 
 - pawn: "skeleton" by sanik.pdo (@sanik.pdo). CC BY 4.0. https://sketchfab.com/3d-models/aad392aff87246179789ac23063856a6
 - room: "St Pancras New Church Crypt" by artfletch (@artfletch). CC BY 4.0. https://sketchfab.com/3d-models/85c68a9125f946af8f5102bb426e2f86
 
-## Music (vendor/music/, all from Wikimedia Commons)
+## Music, first tracks of the first four worlds (all from Wikimedia Commons; playlists are at the end of this file)
 - lewis.ogg: "Estampie Retrové" (Robertsbridge Codex, 14th c.), performed by Metzner. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Estampie_Retrove_Robertsbridge.ogg
 - greek.ogg: "Epitaph of Seikilos" (ancient Greek song). CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Ο_Επιτάφιος_του_Σεῖκιλου_-_Epitaph_of_Seikilos.ogg
 - staunton.ogg: J.S. Bach, Goldberg Variations, Aria, performed by Kimiko Ishizaka (Open Goldberg Variations). CC0. https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_01_-_Aria.ogg
@@ -195,3 +195,125 @@ Changed for the game: fewer polygons, smaller textures, new colours for the two 
 - `12.m4a` Chopin · Nocturne Op. 55 No. 1: CC0, Frederic Chopin. https://commons.wikimedia.org/wiki/File:Nocturne_Op._55_no._1_in_F_minor.mp3
 - `13.m4a` Chopin · Nocturne Op. 55 No. 2: CC0, Frederic Chopin. https://commons.wikimedia.org/wiki/File:Nocturne_Op._55_no._2_in_E_flat_major.mp3
 - `14.m4a` Chopin · Nocturne Op. 62 No. 2: CC0, Frederic Chopin. https://commons.wikimedia.org/wiki/File:Nocturne_Op._62_no._2_in_E_major.mp3
+
+## Playlists of the 15 newer worlds (incompetech.com and Wikimedia Commons; converted to 64 kbps AAC, volume adjusted)
+
+### Orbital Station (`vendor/music/orbital/`)
+- `01.m4a` "Floating Cities" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3
+- `02.m4a` "Space 1990-B" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%201990-B.mp3
+- `03.m4a` "Equatorial Complex" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Equatorial%20Complex.mp3
+- `04.m4a` "Odyssey" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Odyssey.mp3
+- `05.m4a` "Space X-plorers" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/space%20explorers.mp3
+- `06.m4a` "Airship Serenity" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airship%20Serenity.mp3
+
+### Lunar Base (`vendor/music/lunar/`)
+- `01.m4a` "Frozen Star" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frozen%20Star.mp3
+- `02.m4a` "Dreams Become Real" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3
+- `03.m4a` "Clean Soul" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3
+- `04.m4a` "Canon In D Interstellar Mix" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Canon%20In%20D%20Interstellar%20Mix.mp3
+- `05.m4a` "Space 1990" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%201990.mp3
+- `06.m4a` "Dreamy Flashback" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamy%20Flashback.mp3
+
+### Black Hole Observatory (`vendor/music/blackhole/`)
+- `01.m4a` "Impact Lento" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3
+- `02.m4a` "Echoes of Time" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3
+- `03.m4a` "Orion 300XB" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Orion%20300XB.mp3
+- `04.m4a` "Lightless Dawn" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3
+- `05.m4a` "Phantom from Space" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Phantom%20from%20Space.mp3
+- `06.m4a` "Gathering Darkness" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3
+
+### The Abyss (`vendor/music/abyss/`)
+- `01.m4a` Saint-Saëns · Aquarium: CC BY-SA 2.0, Camille Saint-Saëns. https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_07_Aquarium.ogg
+- `02.m4a` Saint-Saëns · The Swan: CC BY-SA 2.0, Camille Saint-Saëns. https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_13_Le_cygne.ogg
+- `03.m4a` "With the Sea" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/With%20the%20Sea.mp3
+- `04.m4a` "Shadowlands 1 - Horizon" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shadowlands%201%20-%20Horizon.mp3
+- `05.m4a` "Tenebrous Brothers Carnival - Mermaid" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tenebrous%20Brothers%20Carnival%20-%20Mermaid.mp3
+- `06.m4a` "Drums of the Deep" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Drums%20of%20the%20Deep.mp3
+
+### Through the Looking-Glass (`vendor/music/looking/`)
+- `01.m4a` "The Other Side of the Door" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Other%20Side%20of%20the%20Door.mp3
+- `02.m4a` "Sneaky Snitch" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3
+- `03.m4a` "Teddy Bear Waltz" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teddy%20Bear%20Waltz.mp3
+- `04.m4a` "Court of the Queen" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Court%20of%20the%20Queen.mp3
+- `05.m4a` "Mischief Maker" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mischief%20Maker.mp3
+- `06.m4a` "Brittle Rille" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brittle%20Rille.mp3
+
+### Pharaoh's Temple (`vendor/music/egypt/`)
+- `01.m4a` "Return of the Mummy" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Return%20of%20the%20Mummy.mp3
+- `02.m4a` "Desert City" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20City.mp3
+- `03.m4a` "Ibn Al-Noor" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ibn%20Al-Noor.mp3
+- `04.m4a` "Curse of the Scarab" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Curse%20of%20the%20Scarab.mp3
+- `05.m4a` "Tenebrous Brothers Carnival - Snake Lady" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tenebrous%20Brothers%20Carnival%20-%20Snake%20Lady.mp3
+- `06.m4a` "Temple of the Manes" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Temple%20of%20the%20Manes.mp3
+
+### Shogun's Castle (`vendor/music/shogun/`)
+- `01.m4a` "Ripples" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ripples.mp3
+- `02.m4a` "Senbazuru" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Senbazuru.mp3
+- `03.m4a` "Finding Movement" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Finding%20Movement.mp3
+- `04.m4a` "Ishikari Lore" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3
+- `05.m4a` "Mountain Emperor" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mountain%20Emperor.mp3
+- `06.m4a` "Big Mojo" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Big%20Mojo.mp3
+
+### Neon Alley (`vendor/music/neon/`)
+- `01.m4a` "Neon Laser Horizon" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Neon%20Laser%20Horizon.mp3
+- `02.m4a` "Laser Groove" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Laser%20Groove.mp3
+- `03.m4a` "Newer Wave" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Newer%20Wave.mp3
+- `04.m4a` "Voltaic" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voltaic.mp3
+- `05.m4a` "Dances and Dames" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dances%20and%20Dames.mp3
+- `06.m4a` "Brain Dance" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brain%20Dance.mp3
+
+### Ice Palace (`vendor/music/ice/`)
+- `01.m4a` "The Snow Queen" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Snow%20Queen.mp3
+- `02.m4a` "Frost Waltz" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frost%20Waltz.mp3
+- `03.m4a` "Winter Chimes" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Winter%20Chimes.mp3
+- `04.m4a` "Winter Reflections" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Winter%20Reflections.mp3
+- `05.m4a` "Night Vigil" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Vigil.mp3
+- `06.m4a` "Ice Demon" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ice%20Demon.mp3
+
+### Enchanted Forest (`vendor/music/forest/`)
+- `01.m4a` "Magic Forest" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magic%20Forest.mp3
+- `02.m4a` "Willow and the Light" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Willow%20and%20the%20Light.mp3
+- `03.m4a` "The Path of the Goblin King" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Path%20of%20the%20Goblin%20King.mp3
+- `04.m4a` "Enchanted Journey" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Journey.mp3
+- `05.m4a` "Moonlight Hall" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moonlight%20Hall.mp3
+- `06.m4a` "Enchanted Valley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Valley.mp3
+
+### Sky Galleon (`vendor/music/sky/`)
+- `01.m4a` "Call to Adventure" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Call%20to%20Adventure.mp3
+- `02.m4a` "Salty Ditty" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Salty%20Ditty.mp3
+- `03.m4a` "Netherworld Shanty" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Netherworld%20Shanty.mp3
+- `04.m4a` "Achaidh Cheide" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3
+- `05.m4a` "Celtic Impulse" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3
+- `06.m4a` "Heroic Age" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3
+
+### Venetian Masquerade (`vendor/music/venice/`)
+- `01.m4a` Vivaldi · Spring, Allegro: CC BY-SA 4.0, music by Antonio Vivaldi; recording by John Harrison (JohnHarrisonViolin.com). https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga
+- `02.m4a` Vivaldi · Spring, Largo: CC BY-SA 4.0, Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison (JohnHarrisonViolin.com). https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga
+- `03.m4a` Vivaldi · Autumn, Allegro: CC BY-SA 4.0, Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison (JohnHarrisonViolin.com). https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga
+- `04.m4a` Vivaldi · Winter, Allegro: CC BY-SA 4.0, Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison (JohnHarrisonViolin.com). https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga
+- `05.m4a` Vivaldi · Winter, Largo: CC BY-SA 4.0, Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison (JohnHarrisonViolin.com). https://commons.wikimedia.org/wiki/File:11_-_Vivaldi_Winter_mvt_2_Largo_-_John_Harrison_violin.ogg
+- `06.m4a` Vivaldi · Mandolin Concerto in C: Public domain (PDM), The Milan Baroque Soloists. https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi%2C_Mandolin_Concerto_in_C_major%2C_RV_425.ogg
+
+### Jade Pyramid (`vendor/music/jade/`)
+- `01.m4a` "Night of the Owl" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20of%20the%20Owl.mp3
+- `02.m4a` "Rite of Passage" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rite%20of%20Passage.mp3
+- `03.m4a` "River Fire" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/River%20Fire.mp3
+- `04.m4a` "Ancient Rite" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ancient%20Rite.mp3
+- `05.m4a` "Firesong" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Firesong.mp3
+- `06.m4a` "Arcane" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Arcane.mp3
+
+### The Nutcracker (`vendor/music/nutcracker/`)
+- `01.m4a` "Dance of the Sugar Plum Fairy" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dance%20of%20the%20Sugar%20Plum%20Fairy.mp3
+- `02.m4a` Tchaikovsky · Waltz of the Flowers: Public domain, see the file page. https://commons.wikimedia.org/wiki/File:P.I._Tchaikovsky%27s_Waltz_of_the_Flowers_Performed_by_The_U.S._Army_Band%2C_c._2019.mp3
+- `03.m4a` "Melodie Victoria" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Melodie%20Victoria.mp3
+- `04.m4a` "We Wish you a Merry Christmas" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/We%20Wish%20You.mp3
+- `05.m4a` "Silent Night" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silent%20Night.mp3
+- `06.m4a` "Oh Holy Night" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oh%20Holy%20Night.mp3
+
+### Haunted Manor (`vendor/music/haunted/`)
+- `01.m4a` "Danse Macabre" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Danse%20Macabre.mp3
+- `02.m4a` "Toccata and Fugue in D Minor" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Toccata%20and%20Fugue%20in%20D%20Minor.mp3
+- `03.m4a` "Ghost Story" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghost%20Story.mp3
+- `04.m4a` "Graveyard Shift" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Graveyard%20Shift.mp3
+- `05.m4a` "Ghost Processional" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghost%20Processional.mp3
+- `06.m4a` "Darkest Child" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3

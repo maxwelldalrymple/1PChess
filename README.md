@@ -6,7 +6,7 @@ Switch pieces to look around, watch Black's moves from where you stand, and try 
 **Play:** https://maxwelldalrymple.github.io/1PChess/
 
 ## Worlds
-19 worlds, each with its own room, pieces and board. The first four have their own playlists (15 songs, shuffled); the new ones borrow the closest one for now.
+19 worlds, each with its own room, pieces and board. Every world has its own shuffled playlist: 15 songs in the first four, 6 in each of the newer ones.
 - **King's Hall**: Lewis medieval pieces, medieval music
 - **Parthenon**: Greek gods in gold and silver, Satie, Gluck and ancient Greek music
 - **Library**: boxwood Staunton, Bach's Goldberg Variations

@@ -12,7 +12,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 import { mergeVertices } from './vendor/three-addons/utils/BufferGeometryUtils.js';
 import { makeWorlds, loadPack, unmirror } from './worlds.js?v=22';
-import { PLAYLISTS } from './vendor/music/playlists.js?v=1';
+import { PLAYLISTS } from './vendor/music/playlists.js?v=2';
 
 // ---------- download progress (drives the loading spinner in index.html) ----------
 export const LOADS = new Map(); // url -> { loaded, total, done }
@@ -661,10 +661,10 @@ export const SETS = {
   },
 };
 for (const id in SETS) if (SETS[id].music && PLAYLISTS[id]) SETS[id].playlist = [SETS[id].music, ...PLAYLISTS[id]];
-// the 15 extra worlds (worlds.js): each borrows the closest existing playlist until it has its own
+// the 15 extra worlds (worlds.js): each has its own playlist; one without would borrow the closest older one (playFrom)
 Object.assign(SETS, makeWorlds({ ornateBoard, downloadedBoard, lewisPiece }));
 for (const id in SETS) {
   const w = SETS[id]; if (!w.playFrom) continue;
-  w.playlist = SETS[w.playFrom].playlist; w.music = w.playlist[0];
+  w.playlist = PLAYLISTS[id] || SETS[w.playFrom].playlist; w.music = w.playlist[0];
   if (w.pack) { KEY[id] = 'pack-' + w.pack; LOADERS[id] = () => loadPack(w.pack, loadGLTF); } else { KEY[id] = 'lewis'; LOADERS[id] = () => loadLewis(); }
 }
